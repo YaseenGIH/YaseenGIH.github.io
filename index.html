@@ -1,426 +1,81 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name | Academic Researcher</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic profile of Dr. Muhammad Yaseen, postdoctoral fellow in crop genomics and seed biology.">
+<title>Dr. Muhammad Yaseen | Plant Genomics & Seed Biology</title>
 <style>
-:root {
-  --navy: #153653;
-  --blue: #2875a5;
-  --light: #f3f7fa;
-  --text: #263746;
-  --muted: #667788;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
-  background: #ffffff;
-}
-
-header {
-  background: white;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 2px 12px #0000000d;
-}
-
-.logo {
-  font-size: 21px;
-  font-weight: bold;
-  color: var(--navy);
-}
-
-nav {
-  display: flex;
-  gap: 23px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: var(--text);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-nav a:hover {
-  color: var(--blue);
-}
-
-.hero {
-  background: linear-gradient(120deg, #edf5fa, #ffffff);
-  padding: 90px 9%;
-  display: flex;
-  align-items: center;
-  gap: 65px;
-}
-
-.profile {
-  width: 220px;
-  height: 250px;
-  border-radius: 12px;
-  background: #dce8f0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: var(--navy);
-  font-size: 19px;
-  flex-shrink: 0;
-}
-
-.hero h1 {
-  font-size: 43px;
-  color: var(--navy);
-  margin-bottom: 10px;
-}
-
-.hero h3 {
-  color: var(--blue);
-  font-weight: 500;
-  margin-bottom: 17px;
-}
-
-.hero p {
-  max-width: 700px;
-  color: var(--muted);
-}
-
-.links {
-  margin-top: 25px;
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.btn {
-  display: inline-block;
-  padding: 10px 20px;
-  background: var(--navy);
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
-  font-size: 14px;
-}
-
-.btn.secondary {
-  background: white;
-  color: var(--navy);
-  border: 1px solid var(--navy);
-}
-
-section {
-  padding: 70px 9%;
-}
-
-section:nth-of-type(even) {
-  background: var(--light);
-}
-
-.section-title {
-  color: var(--navy);
-  font-size: 29px;
-  margin-bottom: 25px;
-}
-
-.about-text {
-  max-width: 950px;
-  color: var(--muted);
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  padding: 25px;
-  background: white;
-  border: 1px solid #e5edf2;
-  border-radius: 9px;
-  box-shadow: 0 4px 14px #00000006;
-}
-
-.card h3 {
-  color: var(--navy);
-  margin-bottom: 10px;
-  font-size: 18px;
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.timeline {
-  border-left: 3px solid var(--blue);
-  padding-left: 25px;
-  margin-left: 8px;
-}
-
-.timeline-item {
-  margin-bottom: 30px;
-}
-
-.timeline-item h3 {
-  color: var(--navy);
-}
-
-.year {
-  color: var(--blue);
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.publication {
-  background: white;
-  padding: 22px;
-  margin-bottom: 16px;
-  border-left: 4px solid var(--blue);
-  border-radius: 5px;
-}
-
-.publication h3 {
-  color: var(--navy);
-  font-size: 17px;
-  margin-bottom: 8px;
-}
-
-.publication p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.publication a {
-  color: var(--blue);
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.contact {
-  text-align: center;
-}
-
-footer {
-  background: var(--navy);
-  color: white;
-  text-align: center;
-  padding: 25px;
-  font-size: 13px;
-}
-
-@media(max-width: 750px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 13px;
-  }
-
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding: 55px 7%;
-  }
-
-  .hero h1 {
-    font-size: 32px;
-  }
-
-  .links {
-    justify-content: center;
-  }
-
-  section {
-    padding: 50px 7%;
-  }
-}
+:root{--navy:#153653;--blue:#2875a5;--pale:#f3f7fa;--text:#263746;--muted:#627486;--line:#e2eaf0}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:#fff}
+header{position:sticky;top:0;z-index:10;background:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;box-shadow:0 2px 12px #0000000c}
+.logo{font-size:20px;font-weight:700;color:var(--navy)}nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:13px;font-weight:600;color:var(--text);text-decoration:none}nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(115deg,#eaf3f8,#fff);padding:72px 9%;display:flex;align-items:center;gap:48px}
+.profile{width:235px;height:294px;object-fit:cover;object-position:center 28%;border-radius:12px;box-shadow:0 10px 28px #173a551c;flex-shrink:0}
+h1{font-size:42px;line-height:1.2;color:var(--navy);margin-bottom:12px}.role{color:var(--blue);font-size:18px;margin-bottom:12px}
+.hero p,.about{max-width:800px;color:var(--muted)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:10px 18px;border-radius:5px;background:var(--navy);color:white;text-decoration:none;font-size:14px}.btn.light{background:white;color:var(--navy);border:1px solid var(--navy)}
+section{padding:62px 9%}section.alt{background:var(--pale)}h2{font-size:28px;color:var(--navy);margin-bottom:22px}h3{color:var(--navy);font-size:18px;margin-bottom:7px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:21px;box-shadow:0 4px 15px #102f4708}.card p,.muted{font-size:14px;color:var(--muted)}
+.timeline{border-left:3px solid var(--blue);padding-left:23px;margin-left:7px}.item{margin:0 0 25px}.date{font-size:13px;font-weight:700;color:var(--blue)}
+.pub{padding:18px 21px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;margin-bottom:14px}.pub p{font-size:14px;color:var(--muted);margin-top:5px}.pub a{color:var(--blue);text-decoration:none;font-weight:600}
+ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{text-align:center}footer{background:var(--navy);color:#fff;text-align:center;padding:23px;font-size:13px}
+@media(max-width:760px){header{flex-direction:column}nav{justify-content:center;gap:12px}.hero{flex-direction:column;text-align:center;padding:48px 7%}.profile{width:190px;height:238px}h1{font-size:33px}.links{justify-content:center}section{padding:48px 7%}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">YOUR NAME</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#education">Education</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<div class="hero">
-  <div class="profile">Your Photo</div>
-
-  <div>
-    <h1>Your Full Name</h1>
-    <h3>Postdoctoral Researcher | Crop Science</h3>
-    <p>
-      Welcome to my academic website. I am a plant science researcher
-      interested in plant stress biology, functional genomics,
-      transcriptomics, bioinformatics and crop improvement.
-      My research focuses on understanding plant responses to
-      environmental stresses and developing strategies for
-      sustainable agricultural production.
-    </p>
-
-    <div class="links">
-      <a class="btn" href="#publications">My Publications</a>
-      <a class="btn secondary" href="#contact">Contact Me</a>
-    </div>
-  </div>
-</div>
-
-<section id="about">
-  <h2 class="section-title">About Me</h2>
-  <p class="about-text">
-    I am a plant science researcher with a Ph.D. in Crop Science
-    from Hainan University, China. My academic background includes
-    plant breeding and genetics, crop physiology and molecular
-    biology. I have research experience in experimental plant
-    science, molecular techniques, omics analysis and scientific
-    research. I am interested in translating molecular findings
-    into practical approaches for crop improvement and stress
-    resilience.
-  </p>
+<header><div class="logo">Dr. Muhammad Yaseen</div><nav>
+<a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav></header>
+<main>
+<div class="hero"><img class="profile" src="profile.jpg" alt="Dr. Muhammad Yaseen">
+<div><h1>Dr. Muhammad Yaseen</h1><div class="role">Postdoctoral Fellow | Crop Genomics &amp; Seed Biology</div>
+<p>Kunming Institute of Botany, Chinese Academy of Sciences, China</p>
+<p style="margin-top:12px">I am a plant scientist working at the intersection of crop genomics, seed molecular ecology and plant stress biology. My research combines genomics, bioinformatics and molecular biology to understand complex agronomic traits and improve plant resilience.</p>
+<div class="links"><a class="btn" href="#publications">View Publications</a><a class="btn light" href="mailto:yaseen@mail.kib.ac.cn">Contact Me</a></div></div></div>
+<section id="about"><h2>About Me</h2><p class="about">I hold a Ph.D. in Crop Genetics and Breeding from Sichuan Agricultural University, China, and an M.S. in Plant Breeding and Genetics from the University of Agriculture, Faisalabad, Pakistan. I am currently a Postdoctoral Fellow at the Kunming Institute of Botany, Chinese Academy of Sciences. My doctoral research used genome-wide association studies and genetic analysis to investigate rice flag-leaf morphology under contrasting nitrogen regimes. My current research investigates how smoke-derived cues regulate seed germination and seedling development, including responses to abiotic stresses such as low temperature. I integrate computational genomics, bioinformatics, wet-lab methods and multi-omics approaches in plant research.</p></section>
+<section class="alt" id="research"><h2>Research Interests</h2><div class="cards">
+<div class="card"><h3>Crop Genomics &amp; Genetics</h3><p>GWAS, QTL mapping, candidate-gene discovery, natural variation and molecular breeding.</p></div>
+<div class="card"><h3>Seed Molecular Ecology</h3><p>Smoke-derived germination cues, seed germination regulation and seedling establishment.</p></div>
+<div class="card"><h3>Plant Stress Biology</h3><p>Seedling resilience and plant responses to low temperature and other abiotic stresses.</p></div>
+<div class="card"><h3>Structural Variation</h3><p>Analysis and validation of structural variations and gene copy-number variations in crop genomes.</p></div>
+<div class="card"><h3>Bioinformatics &amp; Multi-Omics</h3><p>Computational genomics, gene mining, molecular data analysis and biological interpretation.</p></div>
+<div class="card"><h3>Plant Molecular Biology</h3><p>Functional investigation of candidate genes and molecular mechanisms underlying agronomic traits.</p></div>
+</div></section>
+<section id="experience"><h2>Professional Experience</h2><div class="timeline">
+<div class="item"><div class="date">November 2025 – Present</div><h3>Postdoctoral Fellow, Seed Molecular Biology</h3><p class="muted">Kunming Institute of Botany, Chinese Academy of Sciences, China</p><p class="muted">Research on seed molecular ecology, smoke-derived cues, germination, hypocotyl elongation and seedling resilience under abiotic stress.</p></div>
+<div class="item"><div class="date">October 2018 – February 2019</div><h3>Crop Consultant</h3><p class="muted">PepsiCo. International Private Limited, Lahore, Pakistan. Potato crop for chips production.</p></div>
+<div class="item"><div class="date">Current mentoring role</div><h3>Research Training and Student Mentorship</h3><p class="muted">Providing research training and day-to-day mentorship to master's students at the Kunming Institute of Botany.</p></div>
+</div></section>
+<section class="alt" id="education"><h2>Education</h2><div class="timeline">
+<div class="item"><div class="date">March 2019 – June 2025</div><h3>Ph.D. in Crop Genetics and Breeding</h3><p class="muted">Sichuan Agricultural University, Chengdu, China</p><p class="muted">Dissertation: Genome-wide association study to identify major QTLs and candidate genes for flag-leaf morphology under different nitrogen regimes in rice. Advisor: Prof. Li Shigui.</p></div>
+<div class="item"><div class="date">September 2016 – December 2018</div><h3>M.S. in Plant Breeding and Genetics</h3><p class="muted">University of Agriculture, Faisalabad, Pakistan</p><p class="muted">Dissertation: Genetic study for variation in sorghum × sudangrass hybrids for multiple fodder harvest under drought stress. Advisor: Prof. Amir Bibi.</p></div>
+<div class="item"><div class="date">September 2012 – June 2016</div><h3>B.S. in Agricultural Sciences</h3><p class="muted">University of Agriculture, Faisalabad, Pakistan</p></div>
+</div></section>
+<section id="publications"><h2>Peer-Reviewed Publications</h2>
+<div class="pub"><h3>Genetic dissection of flag leaf morphology under contrasting nitrogen regimes in rice.</h3><p>Yaseen M., Iqbal M.F., Hui J., Xuebin Y., et al. Rice Science (2026).</p><a href="https://doi.org/10.1016/j.rsci.2026.11.004" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>Rice grain size: current regulatory mechanisms and future perspectives.</h3><p>Yaseen M., Tariq N., Kanwal R., Farooq A., et al. Journal of Plant Research (2025).</p><a href="https://doi.org/10.1007/s10265-025-01626-8" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>Rice anther tapetum; a vital reproductive cell layer for sporopollenin biosynthesis and pollen exine patterning.</h3><p>Tariq N., Yaseen M., Xu D., et al. Plant Biology (2023).</p><a href="https://doi.org/10.1111/plb.13485" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>Favorable allele mining and breeding utilization of ALK in rice.</h3><p>Zheng L., Liu P., Zhang S., Li J., Yaseen M., et al. Molecular Breeding (2020).</p><a href="https://doi.org/10.1007/s11032-020-01183-z" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>A UCH4–OsMT2b deubiquitinase–metallothionein module coordinates redox and zinc homeostasis to safeguard spikelet fertility.</h3><p>Ali A., Xu P., Du K., Liao Y., Wang Y., Riaz A., Amin W., Yaseen M., et al. The Plant Journal (2026).</p><a href="https://doi.org/10.1111/tpj.70743" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>Agro-Techniques for Lodging Stress Management in Maize-Soybean Intercropping System: A Review.</h3><p>Raza A., Asghar M.A., Ahmad B., Bin C., Hussain M.I., Li W., Iqbal T., Yaseen M., et al. Plants (2020).</p><a href="https://doi.org/10.3390/plants9111592" target="_blank">View article / DOI</a></div>
+<div class="pub"><h3>Correlation study among fodder yield and quality related traits in sorghum × sudangrass hybrids under normal and drought stress conditions.</h3><p>Afzal M.Z., Bibi A., Qadir M., Tariq N., Yaseen M. 3rd International Symposium on Innovations in Plant and Food Sciences (2018).</p></div>
 </section>
-
-<section id="research">
-  <h2 class="section-title">Research Interests</h2>
-  <div class="cards">
-
-    <div class="card">
-      <h3>Plant Stress Biology</h3>
-      <p>Understanding plant responses to drought and other environmental stresses.</p>
-    </div>
-
-    <div class="card">
-      <h3>Functional Genomics</h3>
-      <p>Investigating gene functions and molecular regulatory mechanisms in plants.</p>
-    </div>
-
-    <div class="card">
-      <h3>Transcriptomics</h3>
-      <p>Gene expression analysis and identification of stress-responsive genes.</p>
-    </div>
-
-    <div class="card">
-      <h3>Bioinformatics</h3>
-      <p>RNA-seq analysis, molecular data processing and biological interpretation.</p>
-    </div>
-
-    <div class="card">
-      <h3>Crop Improvement</h3>
-      <p>Developing strategies to improve crop performance and stress tolerance.</p>
-    </div>
-
-    <div class="card">
-      <h3>Plant Biotechnology</h3>
-      <p>Plant tissue culture, molecular biology and genetic improvement.</p>
-    </div>
-
-  </div>
-</section>
-
-<section id="education">
-  <h2 class="section-title">Education & Experience</h2>
-
-  <div class="timeline">
-
-    <div class="timeline-item">
-      <span class="year">2025 – Present</span>
-      <h3>Postdoctoral Fellow</h3>
-      <p>Shenzhen University, China</p>
-    </div>
-
-    <div class="timeline-item">
-      <span class="year">2025</span>
-      <h3>Ph.D. in Crop Science</h3>
-      <p>Hainan University, China</p>
-    </div>
-
-    <div class="timeline-item">
-      <span class="year">Previous</span>
-      <h3>M.Sc. Plant Breeding and Genetics</h3>
-      <p>University of Agriculture Faisalabad, Pakistan</p>
-    </div>
-
-  </div>
-</section>
-
-<section id="publications">
-  <h2 class="section-title">Selected Publications</h2>
-
-  <div class="publication">
-    <h3>Integrated Experimental and Computational Characterization of Antifreeze Peptides from Lateolabrax japonicus: Ice-Affinity Purification, Molecular Docking, and Molecular Dynamics Simulations</h3>
-    <p>Food Chemistry | Published</p>
-    <p>Authors: Taher Abdelnaby et al.</p>
-    <a href="#" target="_blank">Add DOI link</a>
-  </div>
-
-  <div class="publication">
-    <h3>Additional Research Publications</h3>
-    <p>Add your other published articles, journal names, years and DOI links here.</p>
-  </div>
-
-</section>
-
-<section id="projects">
-  <h2 class="section-title">Research Projects</h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Crop Drought Tolerance</h3>
-      <p>Investigating physiological and molecular mechanisms associated with drought responses.</p>
-    </div>
-
-    <div class="card">
-      <h3>Nanotechnology in Agriculture</h3>
-      <p>Exploring nanomaterial-based approaches to improve crop performance under stress.</p>
-    </div>
-
-    <div class="card">
-      <h3>Multi-Omics Research</h3>
-      <p>Integrating transcriptomics and metabolomics to understand plant biological processes.</p>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <h2 class="section-title">Contact Me</h2>
-  <p>For academic collaboration, research discussions and scientific opportunities.</p>
-  <br>
-  <a class="btn" href="mailto:YOUR-EMAIL@example.com">Email Me</a>
-  <br><br>
-  <p>Google Scholar | ORCID | ResearchGate | LinkedIn</p>
-  <p>Add your profile links here.</p>
-</section>
-
-<footer>
-  <p>© 2026 Your Name. Academic Research Portfolio.</p>
-</footer>
-
-</body>
-</html>
+<section class="alt" id="projects"><h2>Research Projects</h2><div class="cards">
+<div class="card"><h3>Smoke Cues and Seed Germination</h3><p>Investigating smoke-derived cues that promote germination and hypocotyl elongation in Nicotiana attenuata, and evaluating potential applications for mitigating low-temperature stress in rapeseed and rice. November 2025 – present.</p></div>
+<div class="card"><h3>Rice Flag-Leaf Architecture under Nitrogen Regimes</h3><p>Genome-wide association analysis identified 57 significant QTLs associated with flag-leaf morphology under contrasting nitrogen regimes, followed by candidate-gene screening. March 2023 – June 2025.</p></div>
+<div class="card"><h3>Gene Pyramiding for Rice Grain Size</h3><p>Rice breeding and genetics research at Sichuan Agricultural University using recurrent breeding and field phenotyping to evaluate grain-size traits. March 2019 – January 2020.</p></div>
+<div class="card"><h3>Vegetable Hybrid Seed Production</h3><p>Tomato, cucumber and pepper cultivation and hybrid seed production under tunnel farming systems. November 2015 – March 2016.</p></div>
+</div></section>
+<section><h2>Honors, Memberships &amp; Service</h2><div class="cards">
+<div class="card"><h3>Honors &amp; Awards</h3><ul><li>Outstanding International Student Award, Sichuan Agricultural University (2019).</li><li>Punjab Educational Endowment Fund Award, Government of Punjab, Pakistan (2012).</li></ul></div>
+<div class="card"><h3>Professional Memberships</h3><ul><li>Plantae Fellow 2027, American Society of Plant Biologists.</li><li>Ecological Society of China, member since 2026.</li><li>Crop Science Society of China, member since 2026.</li></ul></div>
+<div class="card"><h3>Research Training &amp; Conferences</h3><p>Participation and presentations at academic meetings in plant science, fire ecology, sustainable agriculture and food security.</p></div>
+</div></section>
+<section class="contact" id="contact"><h2>Contact</h2><p class="muted">For research collaboration, academic exchange and scientific enquiries.</p>
+<div class="links" style="justify-content:center"><a class="btn" href="mailto:yaseen@mail.kib.ac.cn">yaseen@mail.kib.ac.cn</a><a class="btn light" href="mailto:yaseenyasir000@gmail.com">Personal Email</a></div>
+<p class="muted" style="margin-top:15px">Google Scholar h-index: 4. A direct profile link can be added later.</p></section>
+</main><footer>© 2026 Dr. Muhammad Yaseen. Academic Research Website.</footer>
+</body></html>
