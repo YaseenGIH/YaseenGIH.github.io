@@ -6,28 +6,47 @@
 <meta name="description" content="Academic profile of Dr. Muhammad Yaseen, postdoctoral fellow in crop genomics and seed biology.">
 <title>Dr. Muhammad Yaseen | Plant Genomics & Seed Biology</title>
 <style>
-:root{--navy:#153653;--blue:#2875a5;--pale:#f3f7fa;--text:#263746;--muted:#627486;--line:#e2eaf0}
+:root{--ink:#102a2b;--deep:#0a2022;--forest:#173c35;--green:#39745b;--mint:#a6c7b0;--paper:#edf1e9;--card:#f8faf5;--text:#243b35;--muted:#586d64;--line:#c8d8ce}
 *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:#fff}
-header{position:sticky;top:0;z-index:10;background:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;box-shadow:0 2px 12px #0000000c}
-.logo{font-size:20px;font-weight:700;color:var(--navy)}nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:600;color:var(--text);text-decoration:none}nav a:hover{color:var(--blue)}
-.hero{background:linear-gradient(115deg,#eaf3f8,#fff);padding:72px 9%;display:flex;align-items:center;gap:48px}
-.profile{width:235px;height:294px;object-fit:cover;object-position:center 28%;border-radius:12px;box-shadow:0 10px 28px #173a551c;flex-shrink:0}
-h1{font-size:42px;line-height:1.2;color:var(--navy);margin-bottom:12px}.role{color:var(--blue);font-size:18px;margin-bottom:12px}
-.hero p,.about{max-width:800px;color:var(--muted)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-block;padding:10px 18px;border-radius:5px;background:var(--navy);color:white;text-decoration:none;font-size:14px}.btn.light{background:white;color:var(--navy);border:1px solid var(--navy)}
-section{padding:62px 9%}section.alt{background:var(--pale)}h2{font-size:28px;color:var(--navy);margin-bottom:22px}h3{color:var(--navy);font-size:18px;margin-bottom:7px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:21px;box-shadow:0 4px 15px #102f4708}.card p,.muted{font-size:14px;color:var(--muted)}
-.timeline{border-left:3px solid var(--blue);padding-left:23px;margin-left:7px}.item{margin:0 0 25px}.date{font-size:13px;font-weight:700;color:var(--blue)}
-.pub{padding:18px 21px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;margin-bottom:14px}.pub p{font-size:14px;color:var(--muted);margin-top:5px}.pub a{color:var(--blue);text-decoration:none;font-weight:600}
-ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{text-align:center}footer{background:var(--navy);color:#fff;text-align:center;padding:23px;font-size:13px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:var(--paper)}
+header{position:sticky;top:0;z-index:10;background:#0d2929;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;box-shadow:0 3px 18px #06191a88;border-bottom:1px solid #31554d}
+.logo{font-size:20px;font-weight:700;color:#f1f5ed}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:13px;font-weight:600;color:#e0ebe3;text-decoration:none}
+nav a:hover{color:#a6c7b0}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 82% 18%,#477d6955 0,transparent 34%),linear-gradient(125deg,#0b2428 0%,#153c36 58%,#102b2b 100%);padding:76px 9%;display:flex;align-items:center;gap:48px;border-bottom:1px solid #45695b}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='360' viewBox='0 0 520 360'%3E%3Cg fill='none' stroke='%23a6c7b0' stroke-width='1.15' opacity='.8'%3E%3Cpath d='M370 12 C270 65 470 115 370 170 S470 275 370 345 M410 12 C310 65 510 115 410 170 S510 275 410 345'/%3E%3Cpath d='M370 34 L410 34 M350 68 L390 68 M370 102 L410 102 M390 136 L430 136 M370 170 L410 170 M350 204 L390 204 M370 238 L410 238 M390 272 L430 272 M370 306 L410 306'/%3E%3Ccircle cx='92' cy='95' r='27'/%3E%3Ccircle cx='150' cy='65' r='7'/%3E%3Ccircle cx='160' cy='145' r='12'/%3E%3Ccircle cx='70' cy='175' r='9'/%3E%3Cpath d='M116 83 L143 69 M110 119 L153 140 M83 122 L73 166 M99 68 L145 65'/%3E%3Cpath d='M45 285 C90 230 145 235 175 280 C130 320 75 325 45 285Z M48 285 Q105 280 170 280 M90 281 L78 254 M117 280 L124 250 M143 280 L158 260'/%3E%3C/g%3E%3C/svg%3E");background-repeat:repeat;background-size:520px 360px}
+.profile{width:235px;height:294px;object-fit:cover;object-position:center 28%;border-radius:12px;border:4px solid #d9e7dc;box-shadow:0 12px 34px #041617aa;flex-shrink:0}
+h1{font-size:42px;line-height:1.2;color:#f4f7ef;margin-bottom:12px}.role{color:#b9d7c0;font-size:18px;margin-bottom:12px}
+.hero p{max-width:800px;color:#e1ebe3}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:10px 18px;border-radius:5px;background:#a6c7b0;color:#102a2b;text-decoration:none;font-size:14px;font-weight:700;transition:.2s}
+.btn:hover{background:#d0e1d3;transform:translateY(-1px)}
+.btn.light{background:transparent;color:#f2f6ef;border:1px solid #a6c7b0}
+section{position:relative;padding:62px 9%;background:#edf1e9}
+section.alt{background:radial-gradient(ellipse at 90% 10%,#47745b66 0,transparent 36%),linear-gradient(130deg,#173b35,#102a2b 80%);border-top:1px solid #34594b;border-bottom:1px solid #34594b}
+h2{font-size:28px;color:#153c32;margin-bottom:22px}
+h2:after{content:"";display:block;width:52px;height:4px;background:#548a6b;margin-top:9px;border-radius:3px}
+h3{color:#173c35;font-size:18px;margin-bottom:7px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:21px;box-shadow:0 6px 18px #071c1920;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #071c1935}
+.card p,.muted{font-size:14px;color:var(--muted)}
+section.alt h2{color:#f1f5ed}section.alt h2:after{background:#a6c7b0}
+section.alt .about,section.alt>p{color:#e1ebe3}
+.timeline{border-left:3px solid #548a6b;padding-left:23px;margin-left:7px}.item{margin:0 0 25px}
+.date{font-size:13px;font-weight:700;color:#39745b}section.alt .date{color:#b9d7c0}
+.pub{padding:18px 21px;background:var(--card);border:1px solid var(--line);border-left:5px solid #548a6b;border-radius:7px;margin-bottom:14px;box-shadow:0 5px 16px #071c1918}
+.pub p{font-size:14px;color:var(--muted);margin-top:5px}.pub a{color:#286348;text-decoration:none;font-weight:700}
+ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}
+.contact{text-align:center}.contact .links{justify-content:center}
+footer{background:#081d20;color:#e6eee7;text-align:center;padding:24px;font-size:13px;border-top:3px solid #39745b}
 @media(max-width:760px){header{flex-direction:column}nav{justify-content:center;gap:12px}.hero{flex-direction:column;text-align:center;padding:48px 7%}.profile{width:190px;height:238px}h1{font-size:33px}.links{justify-content:center}section{padding:48px 7%}}
 </style>
 </head>
 <body>
 <header><div class="logo">Dr. Muhammad Yaseen</div><nav>
-<a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#peer-review">Peer Review</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
 </nav></header>
 <main>
 <div class="hero"><img class="profile" src="profile.jpg" alt="Dr. Muhammad Yaseen">
@@ -63,6 +82,18 @@ ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{text-align:cent
 <div class="pub"><h3>Agro-Techniques for Lodging Stress Management in Maize-Soybean Intercropping System: A Review.</h3><p>Raza A., Asghar M.A., Ahmad B., Bin C., Hussain M.I., Li W., Iqbal T., Yaseen M., et al. Plants (2020).</p><a href="https://doi.org/10.3390/plants9111592" target="_blank">View article / DOI</a></div>
 <div class="pub"><h3>Correlation study among fodder yield and quality related traits in sorghum × sudangrass hybrids under normal and drought stress conditions.</h3><p>Afzal M.Z., Bibi A., Qadir M., Tariq N., Yaseen M. 3rd International Symposium on Innovations in Plant and Food Sciences (2018).</p></div>
 </section>
+
+<section id="peer-review" class="alt">
+<h2>Volunteer Peer Review Service</h2>
+<p class="about" style="margin-bottom:22px">Contributing to scholarly quality assurance through volunteer peer review for international journals in plant science and crop research.</p>
+<div class="cards">
+<div class="card"><h3>Frontiers Media S.A.</h3><p><em>Frontiers in Plant Science</em></p></div>
+<div class="card"><h3>Springer</h3><p><em>Plant Molecular Biology Reporter</em></p></div>
+<div class="card"><h3>Taylor &amp; Francis Group</h3><p><em>Plant Production Science</em></p></div>
+<div class="card"><h3>Springer Nature</h3><p><em>BMC Plant Biology</em></p></div>
+</div>
+</section>
+
 <section class="alt" id="projects"><h2>Research Projects</h2><div class="cards">
 <div class="card"><h3>Smoke Cues and Seed Germination</h3><p>Investigating smoke-derived cues that promote germination and hypocotyl elongation in Nicotiana attenuata, and evaluating potential applications for mitigating low-temperature stress in rapeseed and rice. November 2025 – present.</p></div>
 <div class="card"><h3>Rice Flag-Leaf Architecture under Nitrogen Regimes</h3><p>Genome-wide association analysis identified 57 significant QTLs associated with flag-leaf morphology under contrasting nitrogen regimes, followed by candidate-gene screening. March 2023 – June 2025.</p></div>
